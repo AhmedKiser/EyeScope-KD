@@ -1,0 +1,6 @@
+Experiment,Original_Training,Augmented_Training,Total_Training,Validation,Test,Imbalance_Ratio,Weighted_Sampling
+E1_Original,3240,0,3240,693,693,29.761904761904763,False
+E2_General_Augmentation,3240,3240,6480,693,693,29.761904761904763,False
+E3_Targeted_Balancing,3240,7385,10625,693,693,1.0,False
+E4_Two_Stage_Augmentation,3240,18010,21250,693,693,1.0,False
+E5_Limited_Augmentation,3240,7686,10926,693,693,14.880952380952381,True
